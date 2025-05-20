@@ -568,7 +568,7 @@ standard library package Occurrences {
 			 * Occurrences that have inner spaces that completely include this occurrence.
 			 */
 
-			feature surroundedSpace: Occurrence[1] subsets that;
+			end [1] feature surroundedSpace: Occurrence subsets that;
 			end [1] feature surroundingSpace: Occurrence subsets self;
 
 			connector :InsideOf
